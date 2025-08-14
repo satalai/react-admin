@@ -1,0 +1,4 @@
+/* 清理 Vite 模板样式，交由 Ant Design 与页面样式控制 */
+#root {
+  min-height: 100%;
+}
